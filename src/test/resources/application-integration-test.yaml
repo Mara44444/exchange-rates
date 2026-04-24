@@ -1,0 +1,11 @@
+app:
+  exchange-rates:
+    base-currency: USD
+    today-cache-ttl: PT10M
+
+fixer:
+  enabled: true
+  base-url: http://fixer.test/api
+  access-key: test-access-key
+  read-timeout: PT5S
+  connection-timeout: PT2S

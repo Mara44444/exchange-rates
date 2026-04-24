@@ -1,0 +1,6 @@
+app:
+  exchange-rates:
+    base-currency: EUR
+fixer:
+  enabled: true
+
